@@ -1,18 +1,9 @@
 # 👋 Hi, I'm Gajalakshmi U.
 
-### AI & Data Science Student | Python Developer | Aspiring AI Engineer
+### Python Developer | Aspiring AI Engineer
 
 💻 Passionate about building intelligent applications and solving real-world problems through technology.
 
-🎓 Final-year B.Tech Artificial Intelligence & Data Science student at SNS College of Engineering.
-
-🌱 Currently strengthening my skills in Python, Data Structures & Algorithms, Machine Learning, and AI application development.
-
-🚀 Interested in AI Engineering, Machine Learning, and Software Development.
-
----
-
-## 🛠️ Tech Stack & Tools
 
 
 ## 🛠️ Tech Stack & Tools
