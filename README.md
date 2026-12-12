@@ -50,15 +50,7 @@ Consistently learning and solving Data Structures and Algorithms problems using 
 
 [View Repository](https://github.com/gajalaksh22/DSA)
 
----
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=gajalaksh22&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=gajalaksh22\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gajalaksh22&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gajalaksh22\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=gajalaksh22&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=gajalaksh22\&theme=tokyonight\&hide_border=true)" width="70%"/> \</p>
-
----
 
 ## 🏆 Achievements & Experience
 
@@ -67,15 +59,4 @@ Consistently learning and solving Data Structures and Algorithms problems using 
 - Gained practical experience through Python, Web Development, and Machine Learning internships.
 - Developed AI-powered applications and data-driven projects.
 
----
 
-## 🌐 Let's Connect
-
-\
-
-
----
-
-\<p align="center">   💡 \<i>"Learning, building, and improving one project at a time."\</i> \</p>
-
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
